@@ -1,12 +1,19 @@
-# SVBony.SDK
+# SharpAstro.SVBony.SDK
 
-SVBONY cameras from .NET, implementing SharpAstro's `TianWen.DAL` device abstraction so an SVBONY body is driven by
+SVBONY cameras from .NET, implementing SharpAstro's [`SharpAstro.TianWen.DAL`](https://www.nuget.org/packages/SharpAstro.TianWen.DAL) device abstraction so an SVBONY body is driven by
 the same code that drives a ZWO, QHY, Player One or ToupTek one.
 
 Vendor SDK: **SVBCameraSDK v1.13.4** (2025-02-05), Windows x64 and Linux x64, arm64 and arm (`lib/SOURCE.txt` names
 each file and its sha256). The package's `MAJOR.MINOR` started at it (1.13) and moves on with the binding: 1.14 is
 the same vendor SDK, streaming raw video and keeping the cooler below 90 %. The vendor drop has no macOS build. SVBONY's newer
 ToupTek-based line (`svbonycam`) is not this SDK: it is a ToupTek brand, through ToupTek.SDK.
+
+```bash
+dotnet add package SharpAstro.SVBony.SDK
+```
+
+Up to 1.17.141 the package was `SVBony.SDK`, now deprecated in favour of this id; the assembly and the `SVBony.SDK`
+namespace kept their names.
 
 ## Verified on hardware
 
