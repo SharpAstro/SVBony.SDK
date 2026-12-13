@@ -9,7 +9,10 @@
 	<IsAotCompatible>true</IsAotCompatible>
 	<DebugType>embedded</DebugType>
 	<GeneratePackageOnBuild>true</GeneratePackageOnBuild>
-	<PackageId>SVBony.SDK</PackageId>
+	<!-- The package id carries the org prefix (SharpAstro/.github#20). Up to 1.17 it was
+	     published as SVBony.SDK, deprecated on nuget.org in favour of this id. The version is not bumped for the move:
+	     it tracks the vendor SDK (Directory.Build.props), and the new id is the break. The assembly, the csproj and the namespace keep their names. -->
+	<PackageId>SharpAstro.SVBony.SDK</PackageId>
 	<PackageReadmeFile>README.md</PackageReadmeFile>
 	<PackageLicenseFile>LICENSE</PackageLicenseFile>
 	<PackageTags>Astronomy,SVBONY,SVB,Camera</PackageTags>
@@ -70,7 +73,7 @@
 	<ProjectReference Include="..\TianWen.DAL\TianWen.DAL.csproj" />
   </ItemGroup>
   <ItemGroup Condition="!Exists('$(MSBuildThisFileDirectory)..\TianWen.DAL\TianWen.DAL.csproj')">
-	<PackageReference Include="TianWen.DAL" Version="4.2.*" />
+	<PackageReference Include="SharpAstro.TianWen.DAL" Version="5.0.*" />
   </ItemGroup>
 
 </Project>
